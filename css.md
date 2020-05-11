@@ -8,13 +8,13 @@ You will often want something other than the choice the browser has made. This c
 
 ### Examples
 
-* Applying external CSS
+- Applying external CSS
 
 ```
 1 | <link rel="stylesheet" href="styles.css">
 ```
 
-* Applying internal CSS
+- Applying internal CSS
 
 ```
 1 |    <head>
@@ -32,22 +32,22 @@ You will often want something other than the choice the browser has made. This c
 
 ```
 
-* Applying inline CSS
+- Applying inline CSS
 
 ```
-    <body>
-        <p style = "color:#009900; font-size:50px;
-                font-style:italic; text-align:center;">
-            GeeksForGeeks
-        </p>
-    </body>
+1 |    <body>
+2 |     <p style = "color:#009900; font-size:50px;
+3 |             font-style:italic; text-align:center;">
+4 |         GeeksForGeeks
+5 |     </p>
+6 | </body>
 ```
 
 ### links
 
 - https://en.wikipedia.org/wiki/Cascading_Style_Sheets
-- https://www.w3schools.com/css/css_intro.asp
-- https://css-tricks.com/snippets/css/a-guide-to-flexbox/
-- https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/The_box_model
+- [W3Schools](https://www.w3schools.com/css/css_intro.asp)
+- [CSS-tricks](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
+- [The Box Model](https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/The_box_model)
 
 > THINGS AIN'T ALWAYS #000000 AND #ffffff

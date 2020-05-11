@@ -2,7 +2,6 @@
 
 HTML stands for Hypertext Matkup Language. HTML is a language used to create webpages.
 
->
 
 > - Hypertext refers to the Hyperlinks that an HTML page may contain.
 > - Markup Language refers to the way tags are used to define the layout of the page and the elements within the page.
