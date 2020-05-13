@@ -17,7 +17,7 @@ Lets use the script tag and have an example that alerts hello world;
 
 ```
 
-Below are the links to help you get started. \
+Resources to help you get started \
 https://www.codecademy.com/learn/introduction-to-javascript \
 https://www.tutorialspoint.com/javascript/index.htm \
 https://javascript.info/first-steps \
