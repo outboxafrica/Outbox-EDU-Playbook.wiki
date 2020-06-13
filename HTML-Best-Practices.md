@@ -10,14 +10,14 @@ This enables the screen reader pick out the image when it cannot be rendered on 
 ### 4. **Do** - Place external style-sheets within the <head> tag
 This is recommended so as to enable your style-sheets to load as soon as your page is rendered.
 
-5. **Don't** - Overuse <div>
+### 5. **Don't** - Overuse <div>
 There are meaningful tags that give better description to your code, like <section>, <article>, etc. You can find them at the [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element). Avoid unnecessarily using the <div> tags.
 
-6. **DO** - Use lowercase markup
+### 6. **DO** - Use lowercase markup
 As much as HTML can be written in uppercase (<P>Here</P>), it is recommended to use lowercase markup so as to greatly improve readability.
 
-7. **Don't** - Overuse <h1>###
-It is preferable that you use one <h1> per page and only on the most important part of the page (the one you want the users to see first). This improves your design and as well as greatly aids search engines at indexing your site the right way.
+### 7. **Don't** - Overuse <h1>
+Use only one <h1> per page and on the most important part of the page.This improves your design and as well as greatly aids search engines at indexing your site the right way.
 
-8. **Do** - Validate your code###
-Use validators to pick up on wrong code and defects that you are likely to miss out on. You can use the [w3c validator](https://validator.w3.org/nu/#textarea). With this you can validate your site by URL before going live,uploading it, validate by direct input.
+### 8. **Do** - Validate your code
+Use validators like [w3c validator](https://validator.w3.org/nu/#textarea) to pick up on wrong code and defects that you are likely to miss out on. 
