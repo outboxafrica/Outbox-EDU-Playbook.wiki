@@ -14,9 +14,9 @@ This is recommended so as to enable your style-sheets to load as soon as your pa
 There are meaningful tags that give better description to your code, like 'section', 'article', etc. You can find them at the [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element). Avoid unnecessarily using the 'div' tags.
 
 ### 6. **DO** - Use lowercase markup
-As much as HTML can be written in uppercase '(<P>Here</P>)', it is recommended to use lowercase markup so as to greatly improve readability.
+As much as HTML tags can be written in uppercase, it is recommended to use lowercase markup so as to greatly improve readability.
 
-### 7. **Don't** - Overuse <h1>
+### 7. **Don't** - Overuse `<h1>`
 Use only one <h1> per page and on the most important part of the page.This improves your design and as well as greatly aids search engines at indexing your site the right way.
 
 ### 8. **Do** - Validate your code
