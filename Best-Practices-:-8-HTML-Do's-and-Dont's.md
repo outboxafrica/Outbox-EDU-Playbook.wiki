@@ -21,3 +21,6 @@ Use only one `<h1>` on the most important part of each page.This improves your d
 
 ### 8. **Do** - Validate your code
 Use validators like [w3c validator](https://validator.w3.org/nu/#textarea) to pick up on wrong code and defects that you are likely to miss out on. 
+
+
+To go even further, **look** into [HTML Best Practices](https://github.com/hail2u/html-best-practices)
