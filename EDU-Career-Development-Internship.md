@@ -1,10 +1,20 @@
+![Outbox-Career-Dev-Internship](https://github.com/outboxafrica/Outbox-EDU-Playbook/blob/master/Images/OUTBOX%20EDU%20CAREE.png)
 ## About the Internship Program
 In this program, we seek to expose our Alumni to real-life employment situations and projects, to boost their preparedness for stable employment and
 internships upon graduation.
 Engineers in the career camp will get an opportunity to evolve their occupational status individually and corporately.
 **This is a 6-sprints (12 weeks)** product development contract with talent and career development sessions.
 
-## 1.0_ Our Philosophy
+## 📑 Outline...
+1. [Our Philosophy](https://github.com/outboxafrica/Outbox-EDU-Playbook/wiki/EDU-Career-Development-Internship/_edit#10_-our-philosophy)
+2. [Internship Projects](https://github.com/outboxafrica/Outbox-EDU-Playbook/wiki/EDU-Career-Development-Internship/_edit#20_-internship-projects)
+3. [Our Methodology](https://github.com/outboxafrica/Outbox-EDU-Playbook/wiki/EDU-Career-Development-Internship/_edit#30_-our-methodology)
+4. [Talent/Career Team](https://github.com/outboxafrica/Outbox-EDU-Playbook/wiki/EDU-Career-Development-Internship/_edit#40_-talentcareer-team)
+
+***
+
+
+## 🏷️ 1.0_ Our Philosophy
 We believe that knowledge based apprenticeships kick start careers and that work based
 learning is a game changer.
 
@@ -35,7 +45,7 @@ We work together to make our community a better place
 ***
 
 
-## 2.0_ Internship Projects
+## 🏷️ 2.0_ Internship Projects
 1. FullStack Projects.
 2. Internal Projects.
 3. External Projects.
@@ -83,7 +93,7 @@ We work together to make our community a better place
 ***
 
 
-## 3.0_Our Methodology
+## 🏷️ 3.0_ Our Methodology
 
 ### Agile Software Development
 Agile is an iterative approach to project management and software development that helps teams deliver value to their customers faster and with fewer headaches. Instead of betting everything on a "big bang" launch, an agile team delivers work in small, but consumable, increments. Requirements, plans, and results are evaluated continuously so teams have a natural mechanism for responding to change quickly. - [Atlassian](https://www.atlassian.com/agile)
@@ -130,7 +140,7 @@ Agile is an iterative approach to project management and software development th
 
 ***
 
-## 4.0_Talent/Career Team
+## 🏷️ 4.0_ Talent/Career Team
 > #### Andrew Tugume
 > * Talent Developer/Product Owner
 > * Level:Software Engineer
