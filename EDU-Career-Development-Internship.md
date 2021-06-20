@@ -6,10 +6,10 @@ Engineers in the career camp will get an opportunity to evolve their occupationa
 **This is a 6-sprints (12 weeks)** product development contract with talent and career development sessions.
 
 ## 📑 Outline...
-1. [Our Philosophy](https://github.com/outboxafrica/Outbox-EDU-Playbook/wiki/EDU-Career-Development-Internship/_edit#10_-our-philosophy)
-2. [Internship Projects](https://github.com/outboxafrica/Outbox-EDU-Playbook/wiki/EDU-Career-Development-Internship/_edit#20_-internship-projects)
-3. [Our Methodology](https://github.com/outboxafrica/Outbox-EDU-Playbook/wiki/EDU-Career-Development-Internship/_edit#30_-our-methodology)
-4. [Talent/Career Team](https://github.com/outboxafrica/Outbox-EDU-Playbook/wiki/EDU-Career-Development-Internship/_edit#40_-talentcareer-team)
+1. [Our Philosophy](https://github.com/outboxafrica/Outbox-EDU-Playbook/wiki/EDU-Career-Development-Internship#%EF%B8%8F-10_-our-philosophy)
+2. [Internship Projects](https://github.com/outboxafrica/Outbox-EDU-Playbook/wiki/EDU-Career-Development-Internship#%EF%B8%8F-20_-internship-projects)
+3. [Our Methodology](https://github.com/outboxafrica/Outbox-EDU-Playbook/wiki/EDU-Career-Development-Internship#%EF%B8%8F-30_-our-methodology)
+4. [Talent/Career Team](https://github.com/outboxafrica/Outbox-EDU-Playbook/wiki/EDU-Career-Development-Internship#%EF%B8%8F-40_-talentcareer-team)
 
 ***
 
